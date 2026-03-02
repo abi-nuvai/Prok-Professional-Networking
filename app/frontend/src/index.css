@@ -23,3 +23,48 @@
     @apply px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent;
   }
 }
+
+.auth-bg {
+  min-height: 100vh;
+  background-color: #020617; /* slate-950 base */
+  background-image:
+    radial-gradient(circle at 0% 30%, rgba(56, 189, 248, 0.45), transparent 55%),
+    radial-gradient(circle at 60% 0%, rgba(59, 130, 246, 0.35), transparent 55%),
+    radial-gradient(circle at 110% 80%, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 1));
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.auth-glass-card {
+  backdrop-filter: blur(40px) saturate(160%);
+  background-color: rgba(15, 23, 42, 0.65);
+}
+
+.auth-orbit-shape {
+  position: relative;
+  width: 26rem;
+  height: 26rem;
+  border-radius: 9999px;
+  border: 2px solid rgba(59, 130, 246, 0.45);
+  background:
+    radial-gradient(circle at 30% 20%, rgba(191, 219, 254, 0.18), transparent 55%),
+    radial-gradient(circle at 70% 80%, rgba(15, 23, 42, 0.9), rgba(30, 64, 175, 0.45));
+  box-shadow:
+    0 40px 120px rgba(0, 0, 0, 0.9),
+    inset 0 0 40px rgba(15, 23, 42, 0.85);
+  transform-style: preserve-3d;
+  animation: auth-orbit-rotate 26s linear infinite;
+  opacity: 0.45;
+}
+
+@keyframes auth-orbit-rotate {
+  0% {
+    transform: rotateX(55deg) rotateZ(0deg) translate3d(0, 18px, 0);
+  }
+  50% {
+    transform: rotateX(55deg) rotateZ(180deg) translate3d(0, -18px, 0);
+  }
+  100% {
+    transform: rotateX(55deg) rotateZ(360deg) translate3d(0, 18px, 0);
+  }
+}
